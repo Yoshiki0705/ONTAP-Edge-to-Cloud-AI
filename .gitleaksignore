@@ -1,0 +1,8 @@
+# Findings that exist only in already-published git history.
+# The current tree has no finding (gitleaks detect --no-git reports 0).
+# Each line is a fingerprint: <commit>:<file>:<rule>:<line>. No secret value is stored here.
+# Do not add a line for a finding that is present in the current tree; fix the file instead.
+2cadf1b059d05cb54f51ae53769677cd9a4cdcd7:tests/test_ontap_e2e.py:internal-hostname:103
+2cadf1b059d05cb54f51ae53769677cd9a4cdcd7:tests/test_ontap_e2e.py:internal-hostname:174
+2cadf1b059d05cb54f51ae53769677cd9a4cdcd7:tests/test_ontap_e2e.py:internal-hostname:184
+2cadf1b059d05cb54f51ae53769677cd9a4cdcd7:tests/test_ontap_e2e.py:internal-hostname:209
