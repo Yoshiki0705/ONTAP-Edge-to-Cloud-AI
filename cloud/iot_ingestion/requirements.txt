@@ -6,4 +6,4 @@
 boto3==1.43.89
 # 23.0.1 is the first release clear of both advisories that applied to the old floor
 # of 15.0.0 (PYSEC-2024-161 and PYSEC-2026-113).
-pyarrow==23.0.1
+pyarrow==26.0.1
