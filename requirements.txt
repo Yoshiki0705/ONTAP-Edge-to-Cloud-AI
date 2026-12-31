@@ -29,7 +29,7 @@ confluent-kafka==2.15.0
 pandas==2.3.3
 # 23.0.1 is the first release clear of both advisories that applied to the old
 # floor of 15.0.0 (PYSEC-2024-161, fixed in 17.0.0; PYSEC-2026-113, in 23.0.1).
-pyarrow==23.0.1
+pyarrow==26.0.1
 
 # AI/ML
 langchain-aws==0.2.35
