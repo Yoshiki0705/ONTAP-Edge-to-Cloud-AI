@@ -29,14 +29,18 @@ class TestSaveToOntap:
             image_bytes = b"\xff\xd8\xff\xe0" + b"\x00" * 100  # fake JPEG
             timestamp = "20260529T103000Z"
 
+            before = datetime.now(timezone.utc).strftime("%Y/%m/%d")
             result_path = sc.save_to_ontap(image_bytes, timestamp)
+            after = datetime.now(timezone.utc).strftime("%Y/%m/%d")
 
             assert result_path.exists()
             assert result_path.read_bytes() == image_bytes
             assert "rpi5-test" in result_path.name
             assert timestamp in result_path.name
-            # Verify date directory structure
-            assert "/2026/" in str(result_path) or "\\2026\\" in str(result_path)
+            # The directory is the UTC date of the save, not of the timestamp argument.
+            # A fixed year here failed on the first day of 2027.
+            date_dir = result_path.parent.relative_to(tmp_path).as_posix()
+            assert date_dir.endswith((before, after))
 
     def test_creates_directories(self, tmp_path):
         """Test that nested date directories are created automatically."""
