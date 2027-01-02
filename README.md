@@ -213,6 +213,7 @@ aws cloudformation deploy \
 | **AWS パターンカタログ**（9 パターン） | [aws-patterns](docs/ja/aws-patterns/README.md) | [aws-patterns](docs/en/aws-patterns/README.md) |
 | **デプロイメントモデル**（規模・業種別の差分） | [deployment-models](docs/ja/deployment-models/README.md) | [deployment-models](docs/en/deployment-models/README.md) |
 | Agentic AI on AWS | [agentic-ai-on-aws](docs/ja/agentic-ai-on-aws.md) | [agentic-ai-on-aws](docs/en/agentic-ai-on-aws.md) |
+| 2027 年のキーワードと FSx for ONTAP が課題を解く場面 | [2027-keywords-and-fsx-for-ontap](docs/ja/2027-keywords-and-fsx-for-ontap.md) | [2027-keywords-and-fsx-for-ontap](docs/en/2027-keywords-and-fsx-for-ontap.md) |
 | Flexible AI Data Layer（将来展望） | [flexible-ai-data-layer](docs/ja/flexible-ai-data-layer.md) | [flexible-ai-data-layer](docs/en/flexible-ai-data-layer.md) |
 | デプロイガイド | [deployment-guide](docs/ja/deployment-guide.md) | [deployment-guide](docs/en/deployment-guide.md) |
 | **コストモデル**（価格基準日・リージョン・計算式） | [cost-model](docs/ja/cost-model.md) | [cost-model](docs/en/cost-model.md) |
