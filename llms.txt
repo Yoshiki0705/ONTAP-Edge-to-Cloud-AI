@@ -22,6 +22,7 @@ Each line keeps the maturity label the repository's own README uses: **実装あ
 - [S3 Access Point compatibility and constraints](docs/ja/s3ap-compatibility-matrix.md) ([English](docs/en/s3ap-compatibility-matrix.md)): which AWS services can read through an FSx for ONTAP S3 Access Point, the two-layer authorization, and where a standard S3 bucket is still required.
 - [MQTT ingestion to S3 Access Points](cloud/iot_ingestion/): the AWS IoT Core → AWS Lambda → S3 Access Point write path (PutObject landing on FSx for ONTAP). **実装あり / implemented.**
 - [Agentic AI on AWS](docs/ja/agentic-ai-on-aws.md): the design for connecting the aggregated data to agent-based AWS AI services.
+- [2027 keywords and FSx for ONTAP](docs/ja/2027-keywords-and-fsx-for-ontap.md): which 2027 keywords (agent identity, context platforms, sovereignty, sandboxes) affect the data layer, and when FSx for ONTAP or another option fits.
 - [AWS pattern catalog](docs/ja/aws-patterns/README.md) ([English](docs/en/aws-patterns/README.md)): the design patterns for edge-to-cloud, each with its maturity label and a how-to-choose guide.
 
 ## Measurement and verification
